@@ -1,0 +1,24 @@
+# 密钥与凭据：永不进仓库
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+credentials*
+*password*
+id_rsa*
+id_ed25519*
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.log
+
+# 运行数据与本地状态
+data/
+runtime/
+*.db
+*.sqlite
+.DS_Store
